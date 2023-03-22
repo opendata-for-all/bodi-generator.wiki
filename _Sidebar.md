@@ -11,6 +11,7 @@
 
 # Bot components
 
+- Run the bots
 - App.java and Bot.java
 - bot properties
 - Intents
