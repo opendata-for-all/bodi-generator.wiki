@@ -20,7 +20,8 @@
     - Custom queries
     - Get Result
     - Default fallback
-- SQL
+- Information retrieval (SQL)
+
 
 
 
