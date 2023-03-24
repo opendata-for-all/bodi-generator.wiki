@@ -1,13 +1,10 @@
-# Introduction
+# BODI
 
 - What is BODI?
 - Installation
-
-# BODI
-
-- How are bots created? 
-    - Bot definition (DataSchema, DataSource)
+- Usage
     - UI
+    - CLI
 
 # Bot components
 
