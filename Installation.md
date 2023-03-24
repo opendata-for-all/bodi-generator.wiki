@@ -7,7 +7,7 @@ and [xatkit-bot-platform/xatkit-core-library-i18n](https://github.com/xatkit-bot
 
 3 - Clone this repository
 
-5 - Navigate to the root directory and build the project:
+4 - Navigate to the root directory and build the project:
 
 ```bash
 mvn clean compile
