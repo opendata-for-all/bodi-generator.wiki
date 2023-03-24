@@ -3,8 +3,8 @@
 - [What is BODI?](https://github.com/opendata-for-all/bodi-generator/wiki)
 - [Installation](https://github.com/opendata-for-all/bodi-generator/wiki/Installation)
 - [Create your bots](https://github.com/opendata-for-all/bodi-generator/wiki/Create-your-bots)
-    - [UI]()
-    - [CLI]()
+    - [UI](https://github.com/opendata-for-all/bodi-generator/wiki/UI)
+    - [CLI](https://github.com/opendata-for-all/bodi-generator/wiki/CLI)
 
 # Bot components
 
