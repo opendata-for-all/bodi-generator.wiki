@@ -1,3 +1,9 @@
+# Requirements
+
+- Java 16
+- Maven
+- Git
+
 # Installation
 
 1 - [Build the latest version of Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
