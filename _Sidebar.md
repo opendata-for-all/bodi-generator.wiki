@@ -1,6 +1,6 @@
 # BODI
 
-- What is BODI?
+- [What is BODI?](https://github.com/opendata-for-all/bodi-generator/wiki)
 - [Installation](https://github.com/opendata-for-all/bodi-generator/wiki/Installation)
 - [Create your bots](https://github.com/opendata-for-all/bodi-generator/wiki/Create-your-bots)
     - [UI]()
