@@ -1,24 +1,24 @@
 # BODI
 
 - What is BODI?
-- [Installation]
-- [Create your bots]
-    - [UI]
-    - [CLI]
+- [Installation](https://github.com/opendata-for-all/bodi-generator/wiki/Installation)
+- [Create your bots](https://github.com/opendata-for-all/bodi-generator/wiki/Create-your-bots)
+    - [UI]()
+    - [CLI]()
 
 # Bot components
 
-- [Run the bots]
-- [App.java and Bot.java]
-- [bot properties]
-- [Intents]
-- [Entities]
-- [Bot Workflows]
-    - [Guided search]
-    - [Custom queries]
-    - [Get Result]
-    - [Default fallback]
-- [Information retrieval (SQL)]
+- [Run the bots]()
+- [App.java and Bot.java]()
+- [bot properties]()
+- [Intents]()
+- [Entities]()
+- [Bot Workflows]()
+    - [Guided search]()
+    - [Custom queries]()
+    - [Get Result]()
+    - [Default fallback]()
+- [Information retrieval (SQL)]()
 
 
 
