@@ -8,7 +8,7 @@
 
 # Bot components
 
-- [Run the bots]()
+- [Run the bots](https://github.com/opendata-for-all/bodi-generator/wiki/Run-the-bots)
 - [App.java and Bot.java]()
 - [bot properties]()
 - [Intents]()
