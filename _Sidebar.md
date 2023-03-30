@@ -9,7 +9,7 @@
 # Bot components
 
 - [Run the bots](https://github.com/opendata-for-all/bodi-generator/wiki/Run-the-bots)
-- [App.java and Bot.java]()
+- [App.java and Bot.java](https://github.com/opendata-for-all/bodi-generator/wiki/App-and-Bot)
 - [bot properties]()
 - [Intents]()
 - [Entities]()
