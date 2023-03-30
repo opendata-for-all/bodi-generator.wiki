@@ -7,3 +7,5 @@ The user can ask the bot a question related to some dataset. Then, the bot objec
 ### Gif Screenshot
 
 The generated chatbots are built with [Xatkit](https://github.com/xatkit-bot-platform/xatkit), an open-source chatbot development platform.
+
+> 📚 Check the Xatkit [Wiki](https://github.com/xatkit-bot-platform/xatkit/wiki) to learn more about Xatkit chatbots.
